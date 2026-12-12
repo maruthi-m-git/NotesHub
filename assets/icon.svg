@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <radialGradient id="g" cx="54" cy="54" r="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a0810"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </radialGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#g)"/>
+  <g transform="translate(3,6)">
+    <rect x="24" y="28" width="9" height="34" fill="#ff2b3a"/>
+    <rect x="29" y="28" width="4" height="34" fill="#a80010"/>
+    <rect x="24" y="22" width="9" height="6" rx="2" fill="#f2f2f2"/>
+    <polygon points="24,62 33,62 28.5,73" fill="#f2f2f2"/>
+    <polygon points="26.7,67.5 30.3,67.5 28.5,73" fill="#2a2a30"/>
+    <path d="M42 26 H64 L74 36 V70 a4 4 0 0 1 -4 4 H42 a4 4 0 0 1 -4 -4 V30 a4 4 0 0 1 4 -4 Z" fill="#f2f2f2"/>
+    <path d="M64 26 V32 a4 4 0 0 0 4 4 H74 Z" fill="#c4c4cc"/>
+    <rect x="44" y="50" width="22" height="2.5" rx="1.25" fill="#b5b5bd"/>
+    <rect x="44" y="56" width="16" height="2.5" rx="1.25" fill="#b5b5bd"/>
+    <circle cx="50" cy="67" r="5" fill="none" stroke="#e10613" stroke-width="2"/>
+    <path d="M47.5 67 L49.5 69 L53 65" fill="none" stroke="#e10613" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(6 70 65)">
+      <rect x="62" y="58" width="16" height="15" rx="2" fill="#e10613"/>
+      <rect x="65" y="63" width="10" height="2" rx="1" fill="#ffffff"/>
+      <rect x="65" y="68" width="7" height="2" rx="1" fill="#ffffff"/>
+    </g>
+    <rect x="34" y="34" width="24" height="10" rx="3" fill="#e10613"/>
+    <text x="46" y="41.6" font-family="sans-serif" font-weight="800" font-size="7" fill="#ffffff" text-anchor="middle">PDF</text>
+  </g>
+</svg>
